@@ -4,7 +4,7 @@
 
 ### Fullstack Developer · TypeScript lover · AI & Developer Tools
 
-**I build software, automate everything I can, and occasionally make AI spend unreasonable amounts of tokens.**
+**I build software, automate everything I can, and push AI to its limits—one token at a time.**
 
 🇪🇸 Valencia, Spain
 
@@ -76,57 +76,4 @@ If a new model, framework or developer tool drops, there's a good chance I'm alr
     <img src="https://skillicons.dev/icons?i=rust,tauri,docker,kubernetes,git,github,vercel,vite,vitest" />
   </a>
 </p>
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vlcoscar8&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vlcoscar8&layout=compact&hide_border=true&langs_count=8&theme=transparent" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=vlcoscar8&hide_border=true&theme=transparent" />
-</p>
-
----
-
-## 🧩 How I like to work
-
-```text
-Research → Design → Build → Validate → Ship → Repeat
-                         ↑
-                    automate it
-```
-
-I care less about writing code line by line and more about building **systems that make good software inevitable**.
-
----
-
-## 🌎 Find me
-
-<p align="center">
-
-<a href="https://oscarprdev.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐%20Portfolio-111111?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/oscarperez8">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### ⚡ One more thing
-
-**I probably have an AI agent running somewhere right now.**
-
-<br />
-
-<i>Build things. Break things. Learn. Ship.</i>
-
 </div>
