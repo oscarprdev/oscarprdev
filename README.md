@@ -9,7 +9,7 @@
 🇪🇸 Valencia, Spain
 
 <p>
-  <a href="https://oscarprdev.vercel.app/">
+  <a href="[https://oscarprdev.vercel.app/](https://oscarpr.dev/)">
     <img src="https://img.shields.io/badge/Portfolio-oscarprdev.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/oscarperez8">
